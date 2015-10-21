@@ -4,4 +4,4 @@ The goal of this project is to create an open source thermostat for home or offi
 
 Bellow is the documentation for the each source file:
 
-* [src/opt/thermostatPi/thermostatPi.py]
+* [thermostatPi.py]
